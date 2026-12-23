@@ -24,5 +24,37 @@
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/TU_USUARIO/tapa-agujerito-pared-de-palan.git](https://github.com/TU_USUARIO/tapa-agujerito-pared-de-palan.git)
-   cd tapa-agujerito-pared-de-palan
+   git clone https://github.com/EloyFarina/Tapa-agujerito-en-pared-de-stream-de-Palan.git
+   cd Tapa-agujerito-en-pared-de-stream-de-Palan
+   ```
+
+2. (Optional) Create and activate a virtual environment:
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate
+   ```
+
+3. Install the required libraries:
+   ```bash
+   pip install PyQt6 mss numpy pygetwindow
+   ```
+
+4. Run the app:
+   ```bash
+   python TapaAgujeritoEnParedDePalan.py
+   ```
+
+### How to use it
+1. Pick your Chrome or Firefox window from the dropdown menu (hit `↻` if it doesn't show up).
+2. Choose whether to clone pixels from the **Izquierda** (Left) or **Derecha** (Right).
+3. Click **"3. Marcar rectángulo sobre el agujero"** and drag a rectangle over the hole.
+4. Click **"Quitar parche"** whenever you want to remove the overlay.
+
+## 📦 Built With
+* [PyQt6](https://pypi.org/project/PyQt6/) — GUI and transparent click-through overlay.
+* [mss](https://pypi.org/project/mss/) — High-speed screen capture.
+* [NumPy](https://numpy.org/) — Fast pixel array manipulation.
+* [PyGetWindow](https://pypi.org/project/PyGetWindow/) — Browser window detection and tracking.
+
+## 📝 License
+This project is licensed under the MIT License.
