@@ -1,4 +1,4 @@
-# Tapa agujerito pared de Palan
+# Tapa agujerito en pared de stream de Palan
 
 > **Digital spackle for your browser.**  
 > **Tapa agujerito pared de Palan** is a real-time pixel-cloning desktop overlay designed to solve a critical UX flaw in Gabriel Nicolás Palandri's livestreams. Despite being one of the most beloved YouTubers and receiving a massive amount of donations, he remains notoriously reluctant to invest in a $5 tube of spackle. For viewers with OCD, that tiny hole in his wall becomes an unavoidable focal point that hijacks attention from the actual content. This Python utility lets you select the hole, dynamically clone the adjacent wall pixels, and apply a click-through overlay that follows your browser window.
@@ -28,18 +28,12 @@
    cd Tapa-agujerito-en-pared-de-stream-de-Palan
    ```
 
-2. (Optional) Create and activate a virtual environment:
+2. Install the required libraries:
    ```bash
-   python -m venv venv
-   venv\Scripts\activate
+   pip install -r .\requirements.txt
    ```
 
-3. Install the required libraries:
-   ```bash
-   pip install PyQt6 mss numpy pygetwindow
-   ```
-
-4. Run the app:
+3. Run the app:
    ```bash
    python TapaAgujeritoEnParedDePalan.py
    ```
